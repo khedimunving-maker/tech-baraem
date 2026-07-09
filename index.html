@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>جمعية براعم التكنولوجيا | مستغانم، الجزائر</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700;800&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{ --void:#050B18; --cyan:#33E1FF; --amber:#FFB454; --ivory:#F5F8FC; --muted:#8DA0BC; }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  body{ font-family:'Tajawal',sans-serif; background:var(--void); color:var(--ivory); line-height:1.7; overflow-x:hidden; }
+  .wrap{ max-width:1180px; margin:0 auto; padding:0 28px; }
+  
+  /* Navigation */
+  header{ position:sticky; top:0; z-index:100; background:rgba(5,11,24,0.9); backdrop-filter:blur(10px); border-bottom:1px solid rgba(255,255,255,0.1); }
+  nav{ display:flex; justify-content:space-between; align-items:center; padding:15px 0; }
+  .logo-mark{ width:50px; height:50px; border-radius:10px; border:1px solid var(--cyan); }
+  .btn-nav{ background:var(--cyan); color:var(--void); padding:10px 20px; border-radius:8px; font-weight:800; text-decoration:none; }
+  
+  /* Hero Section */
+  .hero{ padding:80px 0; text-align:center; }
+  .hero h1{ font-size:48px; margin-bottom:20px; }
+  .hero h1 span{ color:var(--cyan); }
+  .hero-frame{ max-width:800px; margin:40px auto; border:2px solid var(--cyan); border-radius:15px; overflow:hidden; }
+  
+  /* Gallery Grid */
+  .gallery-grid{ display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:20px; padding:50px 0; }
+  .gallery-item{ border:1px solid rgba(255,255,255,0.1); border-radius:10px; overflow:hidden; }
+  .gallery-item img{ width:100%; height:250px; object-fit:cover; }
+  .gallery-item p{ padding:15px; font-weight:bold; }
+  footer{ padding:50px 0; text-align:center; background:#020610; border-top:1px solid #1a2a4a; }
+</style>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <div style="display:flex; align-items:center; gap:15px;">
+      <img class="logo-mark" src="assets/logo.jpg" alt="Logo">
+      <b>براعم التكنولوجيا</b>
+    </div>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSelx_YuxWbQEA3vVSFFusI6YDuSXDeUBsUZz4vZvL7jv8wKwg/viewform" class="btn-nav">انضم إلينا</a>
+  </nav>
+</header>
+<main>
+  <section class="hero wrap">
+    <h1>نبني <span>جيل المستقبل</span> بالتكنولوجيا</h1>
+    <p>جمعية براعم التكنولوجيا - مستغانم</p>
+    <div class="hero-frame">
+      <img src="assets/hero-img.jpg" alt="Hero Image">
+    </div>
+  </section>
+  <section class="wrap">
+    <h2 style="text-align:center;">إنجازاتنا</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item"><img src="assets/gallery1.jpg"><p>تمثيل الجزائر دولياً</p></div>
+      <div class="gallery-item"><img src="assets/gallery2.jpg"><p>روح الفريق</p></div>
+      <div class="gallery-item"><img src="assets/gallery3.jpg"><p>تحدي الروبوتيك</p></div>
+      <div class="gallery-item"><img src="assets/gallery4.jpg"><p>البرمجة والإبداع</p></div>
+      <div class="gallery-item"><img src="assets/gallery5.jpg"><p>مشاركاتنا التقنية</p></div>
+    </div>
+  </section>
+</main>
+<footer>
+  <p>© 2026 جمعية براعم التكنولوجيا - مستغانم</p>
+</footer>
+</body>
+</html>
